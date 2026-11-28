@@ -1,0 +1,15 @@
+{
+  "upstream": "https://github.com/kineticneticat/hexportation.git",
+  "pinned_revision": "7c983e5e99102aae75a40d8d018b69abececd589",
+  "original_notice_files": {},
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexportation-0.0.3+26.3.1.dev.sha256-9120504b06ee.jar",
+  "reference_rc3_sha256": "9120504b06ee12918a2581c174f8ff855b6c46f736ea3c353b828f3462580440",
+  "upstream_author_attribution": "Unverified. Upstream credits kineticcat.",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

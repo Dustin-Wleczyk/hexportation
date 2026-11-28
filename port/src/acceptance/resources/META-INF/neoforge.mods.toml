@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="hexportation_acceptance"
+version="1"
+displayName="Disposable Hexportation Acceptance Fixture"
+[[dependencies.hexportation_acceptance]]
+modId="hexportation"
+type="required"
+versionRange="[0.0.3,)"
+ordering="AFTER"
+side="BOTH"

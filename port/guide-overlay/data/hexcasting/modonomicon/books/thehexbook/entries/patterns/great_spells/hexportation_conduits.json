@@ -1,0 +1,174 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:hopper"
+  },
+  "id": "hexcasting:patterns/great_spells/hexportation_conduits",
+  "name": "hexportation.entry.conduit",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:make_conduit",
+      "input": "guide.hexportation.patterns.great_spells.conduits.0.input",
+      "op_id": "hexportation:make_conduit",
+      "output": "guide.hexportation.patterns.great_spells.conduits.0.output",
+      "text": "guide.hexportation.patterns.great_spells.conduits.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:send_item",
+      "input": "guide.hexportation.patterns.great_spells.conduits.1.input",
+      "op_id": "hexportation:send_item",
+      "output": "",
+      "text": "guide.hexportation.patterns.great_spells.conduits.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:get_source_inv",
+      "input": "guide.hexportation.patterns.great_spells.conduits.2.input",
+      "op_id": "hexportation:get_source_inv",
+      "output": "guide.hexportation.patterns.great_spells.conduits.2.output",
+      "text": "guide.hexportation.patterns.great_spells.conduits.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:get_sink_inv",
+      "input": "guide.hexportation.patterns.great_spells.conduits.3.input",
+      "op_id": "hexportation:get_sink_inv",
+      "output": "guide.hexportation.patterns.great_spells.conduits.3.output",
+      "text": "guide.hexportation.patterns.great_spells.conduits.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:send_item_filt",
+      "input": "guide.hexportation.patterns.great_spells.conduits.4.input",
+      "op_id": "hexportation:send_item_filt",
+      "output": "",
+      "text": "guide.hexportation.patterns.great_spells.conduits.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:get_view_amount",
+      "input": "guide.hexportation.patterns.great_spells.conduits.5.input",
+      "op_id": "hexportation:get_view_amount",
+      "output": "guide.hexportation.patterns.great_spells.conduits.5.output",
+      "text": "guide.hexportation.patterns.great_spells.conduits.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:get_view_capacity",
+      "input": "guide.hexportation.patterns.great_spells.conduits.6.input",
+      "op_id": "hexportation:get_view_capacity",
+      "output": "guide.hexportation.patterns.great_spells.conduits.6.output",
+      "text": "guide.hexportation.patterns.great_spells.conduits.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "text": "guide.hexportation.patterns.great_spells.conduits.7.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:get_view_name",
+      "input": "guide.hexportation.patterns.great_spells.conduits.8.input",
+      "op_id": "hexportation:get_view_name",
+      "output": "guide.hexportation.patterns.great_spells.conduits.8.output",
+      "text": "guide.hexportation.patterns.great_spells.conduits.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:slurp",
+      "input": "guide.hexportation.patterns.great_spells.conduits.9.input",
+      "op_id": "hexportation:slurp",
+      "output": "",
+      "text": "guide.hexportation.patterns.great_spells.conduits.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:spit",
+      "input": "guide.hexportation.patterns.great_spells.conduits.10.input",
+      "op_id": "hexportation:spit",
+      "output": "",
+      "text": "guide.hexportation.patterns.great_spells.conduits.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexportation:transplace",
+      "input": "guide.hexportation.patterns.great_spells.conduits.11.input",
+      "op_id": "hexportation:transplace",
+      "output": "",
+      "text": "guide.hexportation.patterns.great_spells.conduits.11.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

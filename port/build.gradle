@@ -1,0 +1,45 @@
+plugins { id 'hex.acceptance' }
+version = '0.0.3+26.3.1'
+sourceSets { upstreamCommon; upstreamFabric }
+
+def providerRepo = rootProject.file(providers.gradleProperty('hexLocalMaven').getOrElse('.local-maven'))
+def input = new groovy.json.JsonSlurper().parse(file('provider-lock.json')).first()
+def archive = new File(providerRepo, input.path)
+def digest = java.security.MessageDigest.getInstance('SHA-256').digest(archive.bytes).encodeHex().toString()
+if (digest != input.sha256) throw new GradleException('Unexpected Hexportation MoreIotas input')
+repositories.maven {
+    url = providerRepo
+    metadataSources { artifact() }
+    content { includeGroup 'org.hexcasting.addons.fixture' }
+}
+dependencies.add('compileOnly', input.coordinate)
+dependencies.add('acceptanceCompileOnly', input.coordinate)
+def provider = configurations.detachedConfiguration(dependencies.create(input.coordinate))
+tasks.named('stageAcceptance') {
+    from(provider) { rename { input.runtimeName } }
+}
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/java'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'hexportation-platform'
+    source(sourceSets.main.java)
+}
+dependencies {
+    compileOnly project('common')
+}
+neoForge.mods.named('hexportation') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')
