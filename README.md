@@ -1,6 +1,6 @@
 # hexportation for NeoForge 26.3
 
-**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/kineticneticat/hexportation) · [Pinned source and original notices](https://github.com/kineticneticat/hexportation/tree/7c983e5e99102aae75a40d8d018b69abececd589)
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 through 26.3.0.102 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/kineticneticat/hexportation) · [Pinned source and original notices](https://github.com/kineticneticat/hexportation/tree/7c983e5e99102aae75a40d8d018b69abececd589)
 
 Please do not open pull requests on this fork. Send proposed changes for the original project to its maintainers under their contribution rules. Report problems specific to the NeoForge 26.3 port in this fork’s issue tracker when enabled. See the original material below for its authors, artist, translation, and contributor credits and relative asset links. Recorded attribution: Unverified. Upstream credits kineticcat.
 
@@ -15,7 +15,7 @@ cd port
 ./gradlew "-PhexLocalMaven=${HEXPORT_MAVEN:?Set HEXPORT_MAVEN to the extracted maven directory}" :jar
 ```
 
-In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 profile’s `mods/` directory.
+In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
 
 ### Required runtime dependencies
 
@@ -29,8 +29,8 @@ No addon-specific optional loader dependencies are declared.
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384` (pinned-base)
-- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef` (hexportation-runtime)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r34.e4eb6b46ee9b` (pinned-base)
+- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5` (hexportation-runtime)
 
 ## Notices
 
@@ -53,3 +53,6 @@ Items & Fluids use the fapi inventory api and so should be compatible with most 
 Energy uses the Tech Reborn api which is also compatible with most mods i think
 Conduits also allow for peeking at the contents of a container at either end, and then dictating what items and how many of each should be removed.
 
+## Build inputs from public sources
+
+To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/port/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.
