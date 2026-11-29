@@ -11,7 +11,7 @@ description='''Move items, fluids and energy through Hex Casting conduits.'''
 [[dependencies.hexportation]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.hexportation]]
